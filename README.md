@@ -1,2 +1,2 @@
 # SS-Roster-Updater
-Automated some aspects of [SS Roster](https://docs.google.com/spreadsheets/d/1JQNFVsYgUJVQLdlmnCYedabt0KfCjkFeDh_8T9mK8TQ/edit?gid=0#gid=0).
+Automated many aspects of the Summer Squad roster for incoming students.
